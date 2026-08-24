@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Draftbench monochrome mark">
+  <title>Draftbench mark — monochrome (status bar / notification / print)</title>
+  <!-- Single-colour, no gradient. Inherits currentColor; defaults to white. -->
+  <g fill="none" stroke="currentColor" color="#FFFFFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M114 96 V416"/>
+    <path d="M210 96 H238 A160 160 0 0 1 238 416 H210"/>
+  </g>
+  <rect x="186" y="228" width="140" height="56" rx="28" fill="currentColor" color="#FFFFFF"/>
+</svg>

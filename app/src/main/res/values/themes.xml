@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Spec II.5 note 4: the splash is the adaptive foreground on true black with no
+      bottom branding image. The icon is the branding.
+      Compose owns everything after first frame; this theme only covers the window
+      before that, so it must be #000000 to avoid a white flash on OLED.
+    -->
+    <style name="Theme.Draftbench.Splash" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/oled_black</item>
+        <item name="android:colorBackground">@color/oled_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

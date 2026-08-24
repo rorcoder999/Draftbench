@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive icon foreground. Canvas = 108dp; the launcher may crop the outer 18dp
+  on every side. The mark is scaled 0.55 about centre so it reads at ~57% of the
+  visible 72dp square on every mask shape (spec II.4).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.55"
+        android:scaleY="0.55">
+
+        <path
+            android:pathData="M114,96 L114,416"
+            android:strokeWidth="56"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="86" android:startY="68"
+                    android:endX="426" android:endY="444"
+                    android:startColor="#7CA5F6"
+                    android:endColor="#5B8DEF" />
+            </aapt:attr>
+        </path>
+
+        <path
+            android:pathData="M210,96 L238,96 A160,160 0 0 1 238,416 L210,416"
+            android:strokeWidth="56"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="86" android:startY="68"
+                    android:endX="426" android:endY="444"
+                    android:startColor="#7CA5F6"
+                    android:endColor="#5B8DEF" />
+            </aapt:attr>
+        </path>
+
+        <path
+            android:pathData="M214,228 L298,228 A28,28 0 0 1 298,284 L214,284 A28,28 0 0 1 214,228 Z"
+            android:fillColor="#7CA5F6" />
+    </group>
+</vector>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 360" width="1180" height="360" role="img" aria-label="Draftbench">
+  <title>Draftbench — horizontal lockup</title>
+  <defs>
+    <linearGradient id="dbGradL2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7CA5F6"/>
+      <stop offset="1" stop-color="#5B8DEF"/>
+    </linearGradient>
+  </defs>
+  <!-- Mark, scaled to 240px cap height, left-aligned at x=40 -->
+  <g transform="translate(-14.9 16.6) scale(0.638)">
+    <g fill="none" stroke="url(#dbGradL2)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M114 96 V416"/>
+      <path d="M210 96 H238 A160 160 0 0 1 238 416 H210"/>
+    </g>
+    <rect x="186" y="228" width="140" height="56" rx="28" fill="#7CA5F6"/>
+  </g>
+  <!-- Wordmark. Convert to outlines before shipping (see brand guide). -->
+  <text x="320" y="180" dominant-baseline="central"
+        font-family="Inter, Roboto, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="150" font-weight="600" letter-spacing="-4">
+    <tspan fill="#E8EEF8">draft</tspan><tspan fill="#5B8DEF">bench</tspan>
+  </text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="Draftbench brand preview sheet">
+  <title>Draftbench — brand preview</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7CA5F6"/><stop offset="1" stop-color="#5B8DEF"/>
+    </linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3D5FA8"/>
+    </linearGradient>
+    <g id="mark">
+      <g fill="none" stroke="url(#g)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M114 96 V416"/>
+        <path d="M210 96 H238 A160 160 0 0 1 238 416 H210"/>
+      </g>
+      <rect x="186" y="228" width="140" height="56" rx="28" fill="#7CA5F6"/>
+    </g>
+    <g id="markL">
+      <g fill="none" stroke="url(#gl)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M114 96 V416"/>
+        <path d="M210 96 H238 A160 160 0 0 1 238 416 H210"/>
+      </g>
+      <rect x="186" y="228" width="140" height="56" rx="28" fill="#5B8DEF"/>
+    </g>
+    <g id="markM">
+      <g fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M114 96 V416"/>
+        <path d="M210 96 H238 A160 160 0 0 1 238 416 H210"/>
+      </g>
+      <rect x="186" y="228" width="140" height="56" rx="28" fill="#FFFFFF"/>
+    </g>
+    <clipPath id="circleMask"><circle cx="256" cy="256" r="256"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="700" fill="#000000"/>
+
+  <!-- Lockup -->
+  <g transform="translate(60 60) scale(0.5)">
+    <g transform="translate(-14.9 16.6) scale(0.638)"><use href="#mark"/></g>
+    <text x="320" y="180" dominant-baseline="central"
+          font-family="Inter, Roboto, 'Segoe UI', Arial, sans-serif"
+          font-size="150" font-weight="600" letter-spacing="-4">
+      <tspan fill="#E8EEF8">draft</tspan><tspan fill="#5B8DEF">bench</tspan>
+    </text>
+  </g>
+  <text x="60" y="255" font-family="Inter, Roboto, Arial, sans-serif" font-size="18" fill="#8B9AB5">Horizontal lockup</text>
+
+  <!-- Icon tiles -->
+  <g transform="translate(60 320)">
+    <g>
+      <rect width="160" height="160" rx="36" fill="#000"/>
+      <rect x="0.5" y="0.5" width="159" height="159" rx="35.5" fill="none" stroke="#1A2130"/>
+      <g transform="scale(0.3125)"><g transform="translate(256 256) scale(0.78) translate(-256 -256)"><use href="#mark"/></g></g>
+    </g>
+    <text x="0" y="188" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" fill="#8B9AB5">OLED tile</text>
+  </g>
+
+  <g transform="translate(260 320)">
+    <rect width="160" height="160" rx="36" fill="#ECEFF3"/>
+    <g transform="scale(0.3125)"><g transform="translate(256 256) scale(0.78) translate(-256 -256)"><use href="#markL"/></g></g>
+    <text x="0" y="188" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" fill="#8B9AB5">Light tile</text>
+  </g>
+
+  <g transform="translate(460 320)">
+    <g clip-path="url(#circleMask)" transform="scale(0.3125)">
+      <rect width="512" height="512" fill="#000"/>
+      <g transform="translate(256 256) scale(0.55) translate(-256 -256)"><use href="#mark"/></g>
+    </g>
+    <circle cx="80" cy="80" r="79.5" fill="none" stroke="#1A2130"/>
+    <text x="0" y="188" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" fill="#8B9AB5">Adaptive / circle mask</text>
+  </g>
+
+  <g transform="translate(700 320)">
+    <rect width="160" height="160" rx="36" fill="#0F1520"/>
+    <g transform="scale(0.3125)"><g transform="translate(256 256) scale(0.78) translate(-256 -256)"><use href="#markM"/></g></g>
+    <text x="0" y="188" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" fill="#8B9AB5">Monochrome</text>
+  </g>
+
+  <g transform="translate(900 320)">
+    <rect width="160" height="160" rx="36" fill="#000"/>
+    <rect x="0.5" y="0.5" width="159" height="159" rx="35.5" fill="none" stroke="#FFF"/>
+    <g transform="scale(0.3125)"><g transform="translate(256 256) scale(0.78) translate(-256 -256)">
+      <g fill="none" stroke="#FF00FF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M114 96 V416"/><path d="M210 96 H238 A160 160 0 0 1 238 416 H210"/>
+      </g>
+      <rect x="186" y="228" width="140" height="56" rx="28" fill="#FF00FF"/>
+    </g></g>
+    <text x="0" y="188" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" fill="#8B9AB5">High contrast</text>
+  </g>
+
+  <!-- Scale test -->
+  <g transform="translate(60 560)">
+    <text x="0" y="0" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" fill="#8B9AB5">Legibility at size — 96 / 64 / 48 / 32 / 24 px</text>
+    <g transform="translate(0 20)">
+      <g transform="scale(0.1875)"><use href="#mark"/></g>
+      <g transform="translate(120 16) scale(0.125)"><use href="#mark"/></g>
+      <g transform="translate(215 27) scale(0.09375)"><use href="#mark"/></g>
+      <g transform="translate(290 38) scale(0.0625)"><use href="#mark"/></g>
+      <g transform="translate(345 44) scale(0.046875)"><use href="#mark"/></g>
+    </g>
+  </g>
+
+  <text x="1140" y="660" text-anchor="end" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" fill="#5A6A85">Draftbench v5.1 — brand sheet</text>
+</svg>

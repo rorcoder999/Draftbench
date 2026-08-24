@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spec VIII — OLED palette. Kept in sync with ui/theme/Color.kt. -->
+    <color name="oled_black">#FF000000</color>
+    <color name="oled_surface">#FF0F1520</color>
+    <color name="accent_primary">#FF5B8DEF</color>
+    <color name="accent_light">#FF7CA5F6</color>
+</resources>

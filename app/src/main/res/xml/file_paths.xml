@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Only the capture folder is shared, and only with the camera app the user picks.
+  A broader path would hand every cached file to whatever answers the intent.
+-->
+<paths>
+    <cache-path name="captures" path="captures/" />
+</paths>

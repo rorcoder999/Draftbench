@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 13+ themed icon (spec II.5 note 5). Single colour, alpha only — the
+  system tints this for Material You. Same 0.55 scale as the foreground layer.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512"
+    android:tint="#FFFFFF">
+
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.55"
+        android:scaleY="0.55">
+
+        <path
+            android:pathData="M114,96 L114,416"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="56"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <path
+            android:pathData="M210,96 L238,96 A160,160 0 0 1 238,416 L210,416"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="56"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <path
+            android:pathData="M214,228 L298,228 A28,28 0 0 1 298,284 L214,284 A28,28 0 0 1 214,228 Z"
+            android:fillColor="#FFFFFF" />
+    </group>
+</vector>

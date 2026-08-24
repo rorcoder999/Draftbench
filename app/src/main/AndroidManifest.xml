@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      Spec IV.1 — THE OFFLINE GUARANTEE.
+
+      There is no android.permission.INTERNET here, and there never will be.
+      Without it every socket call in this process fails at the kernel with EPERM.
+      There is no RECORD_AUDIO either (spec v5.3: voice features removed).
+
+      verifyNoNetworkPermission fails the build if any of them reappear,
+      including via a merged library manifest.
+    -->
+
+    <!--
+      ML Kit (feature 58) pulls in Google's datatransport libraries for usage
+      telemetry, and those declare INTERNET and ACCESS_NETWORK_STATE. Merging them
+      would end the offline guarantee as a side effect of adding OCR — which is
+      exactly the kind of quiet capability creep verifyNoNetworkPermission exists
+      to catch, and it would have failed the build here.
+
+      These two lines strip them back out at merge time. The recogniser itself is
+      the bundled model and runs on device, so it does not need them; the telemetry
+      is what loses, and losing it is the point. Do not remove these without
+      changing the Guarantees screen in the same commit.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+
+    <application
+        android:name=".DraftbenchApplication"
+        android:allowBackup="false"
+        android:largeHeap="true"
+        android:hardwareAccelerated="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Draftbench.Splash">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+            android:theme="@style/Theme.Draftbench.Splash"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          Lets the camera app write a captured photo into our cache directory.
+          Not exported, and scoped to one folder (see res/xml/file_paths.xml).
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>
